@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-11-29T22:54:45+00:00",
+ "genere_le": "2026-12-04T18:30:44+00:00",
  "sources": {
   "leParking": "erreur : 8/8 requetes en echec — 403 Client Error: Forbidden for url: https://www.leparking.be/voiture-occasion/austin-mini.html?tri=prix_croissant",
   "lesAnciennes": "ok (41)",
@@ -33,7 +33,7 @@
  },
  "stats": {
   "total": 123,
-  "nouvelles": 0,
+  "nouvelles": 1,
   "pepites": 0,
   "sous_2k": 0
  },
@@ -63,7 +63,9 @@
    ],
    "risque_rouille": "non annonce",
    "vue_le": "2026-09-02T22:03:20+00:00",
-   "nouvelle": false
+   "nouvelle": false,
+   "disparue": true,
+   "disparue_le": "2026-12-04T18:30:44+00:00"
   },
   {
    "id": "a8aceb58c8ec27c9",
@@ -1883,33 +1885,26 @@
    "nouvelle": false
   },
   {
-   "id": "32c8897133bc9f81",
-   "titre": "1997 AUSTIN Mini COOPER 93 / Publiée le 21/07/2026 83 200 km Manuel Essence Gris Mini coop",
-   "description": "1997 AUSTIN Mini COOPER 93 / Publiée le 21/07/2026 83 200 km Manuel Essence Gris Mini cooper 1.3l injection du 02/1997 \"\"\"\"\"\"\"\"\"\"roulante mais il y a de la corrosion perforante\"\"\"\"\"\"\" 6 500 €",
-   "prix": 6500,
-   "annee": 1997,
-   "km": 83200,
+   "id": "0242028632e4c3fc",
+   "titre": "AUSTIN Mini 14 / Publiée le 24/08/2026 19 162 km Manuel Essence Vert Calvados Auto Rétro v",
+   "description": "AUSTIN Mini 14 / Publiée le 24/08/2026 19 162 km Manuel Essence Vert Calvados Auto Rétro vous propose: Austin Mini 1ère immatriculation : 17/10/1972. 19162 kms au compteur. Vert Anglais. Volant bois. Grosse révision mot... 7 000 €",
+   "prix": 7000,
+   "annee": 1972,
+   "km": 19162,
    "lieu": "",
    "pays": "France",
-   "url": "https://www.lesanciennes.com/annonce/austin-mini-cooper-1997-a887651",
-   "image": "https://i.lesanciennes.com/wwCjJ0zZyRQ/pr:800x600/plain/uploads/cars/mini/C2116662/1997-mini-mini-6a5f3bb58ec33.jpg",
+   "url": "https://www.lesanciennes.com/annonce/austin-mini-a920679",
+   "image": "https://assets.lesanciennes.com/uploads/cars/mini/C2050858/1972-mini-classic-6b109d5c895ca.jpg?fit=crop&h=600&ixlib=php-4.1.0&q=85&w=800&s=a26422b05fae98daadcaef392cc5b1d8",
    "source": "lesAnciennes",
-   "score": 42,
+   "score": 41,
    "etat": "bon_etat",
    "cote_estimee": 9500,
-   "ecart_cote": 32,
+   "ecart_cote": 26,
    "tag_budget": "hors budget court terme",
-   "drapeaux": [
-    {
-     "type": "rouille",
-     "texte": "rouille annoncee : corrosion"
-    }
-   ],
-   "risque_rouille": "moyen",
-   "vue_le": "2026-11-20T18:54:47+00:00",
-   "nouvelle": false,
-   "disparue": true,
-   "disparue_le": "2026-11-23T18:17:07+00:00"
+   "drapeaux": [],
+   "risque_rouille": "non annonce",
+   "vue_le": "2026-12-04T18:30:44+00:00",
+   "nouvelle": true
   },
   {
    "id": "5849c6935f5cace7",
@@ -1931,7 +1926,9 @@
    "drapeaux": [],
    "risque_rouille": "non annonce",
    "vue_le": "2026-10-07T16:54:59+00:00",
-   "nouvelle": false
+   "nouvelle": false,
+   "disparue": true,
+   "disparue_le": "2026-12-04T18:30:44+00:00"
   },
   {
    "id": "802da269e2eb659a",
