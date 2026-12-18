@@ -1,8 +1,8 @@
 {
- "genere_le": "2026-12-09T22:54:48+00:00",
+ "genere_le": "2026-12-18T10:05:06+00:00",
  "sources": {
   "leParking": "erreur : 8/8 requetes en echec — 403 Client Error: Forbidden for url: https://www.leparking.be/voiture-occasion/austin-mini.html?tri=prix_croissant",
-  "lesAnciennes": "ok (41)",
+  "lesAnciennes": "ok (39)",
   "ParuVendu": "ok (21)",
   "eBay": "desactivee",
   "Car & Classic": "desactivee"
@@ -32,41 +32,12 @@
   "commentaire": "Estimation du rapatriement en euros : transport plus formalites d'immatriculation (quitus fiscal, carte grise). Ordres de grandeur pour comparer deux annonces, pas un devis. Les pays listes dans hors_ue ajoutent droits de douane et TVA a l'import, non comptes ici."
  },
  "stats": {
-  "total": 124,
+  "total": 122,
   "nouvelles": 0,
   "pepites": 0,
   "sous_2k": 0
  },
  "annonces": [
-  {
-   "id": "015556a4966b27ef",
-   "titre": "1988 AUSTIN Mini 1000 Mayfair Cuir 50 / Publiée le 28/04/2026 84 000 km Manuel Essence Ver",
-   "description": "1988 AUSTIN Mini 1000 Mayfair Cuir 50 / Publiée le 28/04/2026 84 000 km Manuel Essence Vert MINI AUSTIN 1000cc Mayfair Cuir Connolly complet 84000 Km Restaurée mais immobilisée pendant 15 ans ATTENTION! Bien lire l’annonce jusqu’au bout ! Ven... 5 000 €",
-   "prix": 5000,
-   "annee": 1988,
-   "km": 84000,
-   "lieu": "",
-   "pays": "France",
-   "url": "https://www.lesanciennes.com/annonce/austin-mini-1000-mayfair-cuir-1988-a864373",
-   "image": "https://assets.lesanciennes.com/uploads/cars/mini/C2058997/1988-mini-mini-69f0ab0ae2539.jpg?fit=crop&h=600&ixlib=php-4.1.0&q=85&w=800&s=9a9d9cff5fe6a12e462d63d8f3ba8b15",
-   "source": "lesAnciennes",
-   "score": 75,
-   "etat": "bon_etat",
-   "cote_estimee": 9500,
-   "ecart_cote": 47,
-   "tag_budget": "hors budget court terme",
-   "drapeaux": [
-    {
-     "type": "bon",
-     "texte": "restauree, restaure"
-    }
-   ],
-   "risque_rouille": "non annonce",
-   "vue_le": "2026-09-02T22:03:20+00:00",
-   "nouvelle": false,
-   "disparue": true,
-   "disparue_le": "2026-12-04T18:30:44+00:00"
-  },
   {
    "id": "a8aceb58c8ec27c9",
    "titre": "mini austin 1275gt 1300 vhc vhrs",
@@ -1931,30 +1902,6 @@
    "nouvelle": false
   },
   {
-   "id": "5849c6935f5cace7",
-   "titre": "1972 AUSTIN Mini 14 / Publiée le 24/08/2026 19 162 km Manuel Essence Vert Calvados Auto Ré",
-   "description": "1972 AUSTIN Mini 14 / Publiée le 24/08/2026 19 162 km Manuel Essence Vert Calvados Auto Rétro vous propose: Austin Mini 8 000 € 1ère immatriculation : 17/10/1972. 19162 kms au compteur. Vert Anglais. Volant bois. Grosse révi... 7 000 € Mis en avant",
-   "prix": 7000,
-   "annee": 1972,
-   "km": 19162,
-   "lieu": "",
-   "pays": "France",
-   "url": "https://www.lesanciennes.com/annonce/1972-austin-mini-a920679",
-   "image": "https://assets.lesanciennes.com/uploads/cars/mini/C2050858/1972-mini-mini-6a6536a5c2697.jpg?fit=crop&h=600&ixlib=php-4.1.0&q=85&w=800&s=8251fa3695c5f3ff3bd68549758f74f0",
-   "source": "lesAnciennes",
-   "score": 41,
-   "etat": "bon_etat",
-   "cote_estimee": 9500,
-   "ecart_cote": 26,
-   "tag_budget": "hors budget court terme",
-   "drapeaux": [],
-   "risque_rouille": "non annonce",
-   "vue_le": "2026-10-07T16:54:59+00:00",
-   "nouvelle": false,
-   "disparue": true,
-   "disparue_le": "2026-12-04T18:30:44+00:00"
-  },
-  {
    "id": "802da269e2eb659a",
    "titre": "mini austin 1000",
    "description": "mini austin 1000 Année 1991 Kilomètre(s) 140000 Energie ESSENCE Couleur VERT Boite MANUELLE Portes 2 PORTES Catégorie CITADINE",
@@ -2401,16 +2348,16 @@
    "nouvelle": false
   },
   {
-   "id": "0620b1ef50a346c6",
-   "titre": "ROVER Mini MPI Brooklands - 1998 78 / Publiée le 29/07/2026 55 000 km Manuel Essence Gris ",
-   "description": "ROVER Mini MPI Brooklands - 1998 78 / Publiée le 29/07/2026 55 000 km Manuel Essence Gris Origines de la Mini Cooper Sportspack “Brooklands” À la fin des années 90, la Cooper Sportspack s’impose comme la version la plus aboutie de la Mini c... Prix sur demande",
+   "id": "b43a3bf14ed0605d",
+   "titre": "ROVER Mini Cooper Sport - 2000 78 / Publiée le 29/06/2026 40 600 km Manuel Essence Gris Un",
+   "description": "ROVER Mini Cooper Sport - 2000 78 / Publiée le 29/06/2026 40 600 km Manuel Essence Gris Une fin de série mythique dans un état de conservation clinique ! Nous avons le plaisir de proposer à la vente cette magnifique Mini 1.3 MPI Cooper Sp... Prix sur demande",
    "prix": 0,
-   "annee": 1998,
-   "km": 55000,
+   "annee": 2000,
+   "km": 40600,
    "lieu": "",
    "pays": "France",
-   "url": "https://www.lesanciennes.com/annonce/rover-mini-mpi-brooklands-1998-a874407",
-   "image": "https://assets.lesanciennes.com/uploads/cars/mini/C2075612/1998-mini-mini-6a155ccb902b0.jpg?fit=crop&h=600&ixlib=php-4.1.0&q=85&w=800&s=fa861ad38a176246179afa87cfcfe3ed",
+   "url": "https://www.lesanciennes.com/annonce/rover-mini-cooper-sport-2000-a882999",
+   "image": "https://assets.lesanciennes.com/uploads/cars/mini/C2101665/2000-mini-mini-6a42797ee3add.jpg?fit=crop&h=600&ixlib=php-4.1.0&q=85&w=800&s=0a49e3c229f7907e9c3d1b803bd4e5f1",
    "source": "lesAnciennes",
    "score": 18,
    "etat": "bon_etat",
@@ -2423,16 +2370,16 @@
    "nouvelle": false
   },
   {
-   "id": "b43a3bf14ed0605d",
-   "titre": "ROVER Mini Cooper Sport - 2000 78 / Publiée le 29/06/2026 40 600 km Manuel Essence Gris Un",
-   "description": "ROVER Mini Cooper Sport - 2000 78 / Publiée le 29/06/2026 40 600 km Manuel Essence Gris Une fin de série mythique dans un état de conservation clinique ! Nous avons le plaisir de proposer à la vente cette magnifique Mini 1.3 MPI Cooper Sp... Prix sur demande",
+   "id": "0620b1ef50a346c6",
+   "titre": "ROVER Mini MPI Brooklands - 1998 78 / Publiée le 29/07/2026 55 000 km Manuel Essence Gris ",
+   "description": "ROVER Mini MPI Brooklands - 1998 78 / Publiée le 29/07/2026 55 000 km Manuel Essence Gris Origines de la Mini Cooper Sportspack “Brooklands” À la fin des années 90, la Cooper Sportspack s’impose comme la version la plus aboutie de la Mini c... Prix sur demande",
    "prix": 0,
-   "annee": 2000,
-   "km": 40600,
+   "annee": 1998,
+   "km": 55000,
    "lieu": "",
    "pays": "France",
-   "url": "https://www.lesanciennes.com/annonce/rover-mini-cooper-sport-2000-a882999",
-   "image": "https://assets.lesanciennes.com/uploads/cars/mini/C2101665/2000-mini-mini-6a42797ee3add.jpg?fit=crop&h=600&ixlib=php-4.1.0&q=85&w=800&s=0a49e3c229f7907e9c3d1b803bd4e5f1",
+   "url": "https://www.lesanciennes.com/annonce/rover-mini-mpi-brooklands-1998-a874407",
+   "image": "https://assets.lesanciennes.com/uploads/cars/mini/C2075612/1998-mini-mini-6a155ccb902b0.jpg?fit=crop&h=600&ixlib=php-4.1.0&q=85&w=800&s=fa861ad38a176246179afa87cfcfe3ed",
    "source": "lesAnciennes",
    "score": 18,
    "etat": "bon_etat",
@@ -2464,7 +2411,9 @@
    "drapeaux": [],
    "risque_rouille": "non annonce",
    "vue_le": "2026-11-07T10:54:57+00:00",
-   "nouvelle": false
+   "nouvelle": false,
+   "disparue": true,
+   "disparue_le": "2026-12-18T10:05:06+00:00"
   },
   {
    "id": "a4b15e4e54674a3e",
@@ -2489,28 +2438,6 @@
    "nouvelle": false
   },
   {
-   "id": "1864d0fd918b3cac",
-   "titre": "AUSTIN Mini Cooper S - 1964 75 / Publiée le 08/03/2026 37 390 km Manuel Essence Vert Nous ",
-   "description": "AUSTIN Mini Cooper S - 1964 75 / Publiée le 08/03/2026 37 390 km Manuel Essence Vert Nous vous proposons à la vente cette exceptionnelle Austin Mini Cooper S Mk1 dans sa ravissante teinte Almond Green. Livrée neuve en France le 28 mars... Prix sur demande",
-   "prix": 0,
-   "annee": 1964,
-   "km": 37390,
-   "lieu": "",
-   "pays": "France",
-   "url": "https://www.lesanciennes.com/annonce/austin-mini-cooper-s-1964-a753679",
-   "image": "https://assets.lesanciennes.com/uploads/cars/mini/C1830718/1964-mini-mini-67968448e79f7.jpg?fit=crop&h=600&ixlib=php-4.1.0&q=85&w=800&s=117097042f39f74e8eccd324fc39fabd",
-   "source": "lesAnciennes",
-   "score": 14,
-   "etat": "bon_etat",
-   "cote_estimee": 9500,
-   "ecart_cote": null,
-   "tag_budget": "hors budget",
-   "drapeaux": [],
-   "risque_rouille": "non annonce",
-   "vue_le": "2026-09-02T22:03:20+00:00",
-   "nouvelle": false
-  },
-  {
    "id": "24b853362a1705ad",
    "titre": "MINI 1.3 SPI Cabriolet Arc de Triomphe - 1994 78 / Publiée le 11/06/2026 128 000 km Manuel",
    "description": "MINI 1.3 SPI Cabriolet Arc de Triomphe - 1994 78 / Publiée le 11/06/2026 128 000 km Manuel Essence Noir Voici l’une des plus belles Arc de Triomphe passées entre nos mains depuis près de 20 ans. En 1994, un propriétaire entre dans la concession parisienn... Prix sur demande",
@@ -2531,6 +2458,30 @@
    "risque_rouille": "non annonce",
    "vue_le": "2026-09-02T22:03:20+00:00",
    "nouvelle": false
+  },
+  {
+   "id": "1864d0fd918b3cac",
+   "titre": "AUSTIN Mini Cooper S - 1964 75 / Publiée le 08/03/2026 37 390 km Manuel Essence Vert Nous ",
+   "description": "AUSTIN Mini Cooper S - 1964 75 / Publiée le 08/03/2026 37 390 km Manuel Essence Vert Nous vous proposons à la vente cette exceptionnelle Austin Mini Cooper S Mk1 dans sa ravissante teinte Almond Green. Livrée neuve en France le 28 mars... Prix sur demande",
+   "prix": 0,
+   "annee": 1964,
+   "km": 37390,
+   "lieu": "",
+   "pays": "France",
+   "url": "https://www.lesanciennes.com/annonce/austin-mini-cooper-s-1964-a753679",
+   "image": "https://assets.lesanciennes.com/uploads/cars/mini/C1830718/1964-mini-mini-67968448e79f7.jpg?fit=crop&h=600&ixlib=php-4.1.0&q=85&w=800&s=117097042f39f74e8eccd324fc39fabd",
+   "source": "lesAnciennes",
+   "score": 14,
+   "etat": "bon_etat",
+   "cote_estimee": 9500,
+   "ecart_cote": null,
+   "tag_budget": "hors budget",
+   "drapeaux": [],
+   "risque_rouille": "non annonce",
+   "vue_le": "2026-09-02T22:03:20+00:00",
+   "nouvelle": false,
+   "disparue": true,
+   "disparue_le": "2026-12-18T10:05:06+00:00"
   },
   {
    "id": "772931f0fae8b04a",
