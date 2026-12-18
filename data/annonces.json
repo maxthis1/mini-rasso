@@ -1,8 +1,8 @@
 {
- "genere_le": "2026-12-18T17:24:46+00:00",
+ "genere_le": "2026-12-18T17:54:46+00:00",
  "sources": {
   "leParking": "erreur : 8/8 requetes en echec — 403 Client Error: Forbidden for url: https://www.leparking.be/voiture-occasion/austin-mini.html?tri=prix_croissant",
-  "lesAnciennes": "ok (41)",
+  "lesAnciennes": "ok (40)",
   "ParuVendu": "ok (21)",
   "eBay": "desactivee",
   "Car & Classic": "desactivee"
@@ -32,7 +32,7 @@
   "commentaire": "Estimation du rapatriement en euros : transport plus formalites d'immatriculation (quitus fiscal, carte grise). Ordres de grandeur pour comparer deux annonces, pas un devis. Les pays listes dans hors_ue ajoutent droits de douane et TVA a l'import, non comptes ici."
  },
  "stats": {
-  "total": 122,
+  "total": 121,
   "nouvelles": 0,
   "pepites": 0,
   "sous_2k": 0
@@ -459,35 +459,6 @@
    "risque_rouille": "non annonce",
    "vue_le": "2026-09-02T22:03:20+00:00",
    "nouvelle": false
-  },
-  {
-   "id": "06cad85bbd43b663",
-   "titre": "1981 AUSTIN Mini clubman estate 45 / Publiée le 11/11/2025 Manuel Essence Blanc Leyland cl",
-   "description": "1981 AUSTIN Mini clubman estate 45 / Publiée le 11/11/2025 Manuel Essence Blanc Leyland clubman estate de 1981. -Complète -Moteur 1000 non bloqué -Non tournante, souci pompe à essence et batterie HS Démarches administratives et li... 3 000 €",
-   "prix": 3000,
-   "annee": 1981,
-   "km": 0,
-   "lieu": "",
-   "pays": "France",
-   "url": "https://www.lesanciennes.com/annonce/austin-mini-clubman-estate-1981-a785391",
-   "image": "https://assets.lesanciennes.com/uploads/cars/mini/C1894589/1981-mini-mini-68453d4e930f5.jpg?fit=crop&h=600&ixlib=php-4.1.0&q=85&w=800&s=5b9794be67eaa64c7a1ec533e77bdbd3",
-   "source": "lesAnciennes",
-   "score": 55,
-   "etat": "bon_etat",
-   "cote_estimee": 9500,
-   "ecart_cote": 68,
-   "tag_budget": "a financer",
-   "drapeaux": [
-    {
-     "type": "rouille",
-     "texte": "rouille annoncee : arche"
-    }
-   ],
-   "risque_rouille": "moyen",
-   "vue_le": "2026-10-13T17:09:26+00:00",
-   "nouvelle": false,
-   "disparue": true,
-   "disparue_le": "2026-12-08T17:47:25+00:00"
   },
   {
    "id": "4aca97ea658b1d68",
