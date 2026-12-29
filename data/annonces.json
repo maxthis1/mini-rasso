@@ -1,8 +1,8 @@
 {
- "genere_le": "2026-12-29T17:54:50+00:00",
+ "genere_le": "2026-12-29T18:24:54+00:00",
  "sources": {
   "leParking": "erreur : 8/8 requetes en echec — 403 Client Error: Forbidden for url: https://www.leparking.be/voiture-occasion/austin-mini.html?tri=prix_croissant",
-  "lesAnciennes": "ok (40)",
+  "lesAnciennes": "ok (42)",
   "ParuVendu": "ok (22)",
   "eBay": "desactivee",
   "Car & Classic": "desactivee"
@@ -33,7 +33,7 @@
  },
  "stats": {
   "total": 122,
-  "nouvelles": 1,
+  "nouvelles": 0,
   "pepites": 0,
   "sous_2k": 0
  },
@@ -1802,7 +1802,7 @@
    "drapeaux": [],
    "risque_rouille": "non annonce",
    "vue_le": "2026-12-29T17:54:50+00:00",
-   "nouvelle": true
+   "nouvelle": false
   },
   {
    "id": "426f33ee84353084",
